@@ -1,0 +1,43 @@
+--- Fear/Greed Dataset ---
+Shape: (2644, 4)
+Columns: timestamp, value, classification, date
+Missing values:
+timestamp         0
+value             0
+classification    0
+date              0
+dtype: int64
+Sample:
+    timestamp  ...        date
+0  1517463000  ...  2018-02-01
+1  1517549400  ...  2018-02-02
+
+[2 rows x 4 columns]
+
+--- Hyperliquid Dataset ---
+Shape: (211224, 16)
+Columns: Account, Coin, Execution Price, Size Tokens, Size USD, Side, Timestamp IST, Start Position, Direction, Closed PnL, Transaction Hash, Order ID, Crossed, Fee, Trade ID, Timestamp
+Missing values:
+Account             0
+Coin                0
+Execution Price     0
+Size Tokens         0
+Size USD            0
+Side                0
+Timestamp IST       0
+Start Position      0
+Direction           0
+Closed PnL          0
+Transaction Hash    0
+Order ID            0
+Crossed             0
+Fee                 0
+Trade ID            0
+Timestamp           0
+dtype: int64
+Sample:
+                                      Account  ...     Timestamp
+0  0xae5eacaf9c6b9111fd53034a602c192a04e082ed  ...  1.730000e+12
+1  0xae5eacaf9c6b9111fd53034a602c192a04e082ed  ...  1.730000e+12
+
+[2 rows x 16 columns]
